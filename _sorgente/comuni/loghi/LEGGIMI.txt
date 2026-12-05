@@ -1,0 +1,3 @@
+Logo usato nel kit del sito gpt
+- chatgpt.svg: simbolo di OpenAI da Simple Icons (simple-icons@13.21.0, via cdn.jsdelivr.net), colorato. Marchio di OpenAI, mostrato solo per indicare lo strumento: nessuna approvazione o partnership (lo dice anche la nota in fondo alle pagine)
+Icone del kit (comuni/icone): aperture, sparkles, wand-sparkles, da Lucide (licenza ISC)
